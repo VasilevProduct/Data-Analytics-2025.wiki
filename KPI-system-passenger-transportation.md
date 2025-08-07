@@ -1,11 +1,11 @@
 <img width="668" height="757" alt="image" src="https://github.com/user-attachments/assets/4490aa1d-cefa-4567-a794-0af6fbd099bc" />
 
 Разработал систему KPI на основании критериев.
-- Сделал таблицу показателей куда пользователь вносит данные: ФИО, Таб.№, фактические данные;
+- Таблица показателей куда пользователь вносит данные: ФИО, Таб.№, фактические данные;
 
 <img width="682" height="201" alt="image" src="https://github.com/user-attachments/assets/e3c60632-96b7-46e6-9516-f3eba813da31" />
 
-- Таблицу KPI данные рассчитываются по формуле на основании данных с таблицы "Показателей" и "Нормы";
+- Таблица KPI данные рассчитываются по формуле на основании данных с таблицы "Показателей" и "Нормы";
 
 <img width="806" height="122" alt="image" src="https://github.com/user-attachments/assets/7180338f-a6ea-419c-a343-a1a1acb29a01" />
 <img width="197" height="103" alt="image" src="https://github.com/user-attachments/assets/0d96a907-a7b4-4167-8e53-e7df4a06ae59" />
